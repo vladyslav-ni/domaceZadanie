@@ -1,1 +1,2 @@
 # domaceZadanie
+Moja aplikácia v Pythone, v ktorej sa vygeneruje 50 nahodných čísel (hmotnosť telesa), zoradia sa od najmenšieho po najväčšie a vypočita sa ich priemer, minimálna a maximálna hodnota. Nasledne program pre každé číslo vypočita gravitačnú silu podľa vzorca Fg = m * g a obe polia hodnôt zobrazí v jednom spoločnom grafe. V aplikácii je tiež pole, do ktorého sa dá napísať hoci aky hodnotu hmotnosti telesa a podľa rovnakého vzorca sa vypočita jej gravitačná sila. Súčasťou projektu je aj skompilovaný .exe súbor.
